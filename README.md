@@ -1,6 +1,6 @@
 # Leica M9 亮点、黑点、坏线修复工具
 
-**本工具已下架。需要修复的 M9 玩家请联系作者，免费帮刷：[GitHub Issues](https://github.com/junpengxx/leica-m9-hotpixel-repair/issues)**
+**本工具已下架。需要修复的 M9 玩家请联系作者，免费帮刷：微信 Muuchacho（加好友请备注：徕卡  M9 坏点），或  [GitHub Issues](https://github.com/junpengxx/leica-m9-hotpixel-repair/issues)**
 
 ## 关于这个工具
 
@@ -14,7 +14,7 @@
 
 # Leica M9 Hot / Dark Pixel & Bad-Line Repair Tool
 
-**This tool has been taken down. M9 owners who need the repair: contact the author and I will do it for free: [GitHub Issues](https://github.com/junpengxx/leica-m9-hotpixel-repair/issues)**
+**This tool has been taken down. M9 owners who need the repair: contact the author and I will do it for free: WeChat Muuchacho (note: Leica M9 bad pixels), or [GitHub Issues](https://github.com/junpengxx/leica-m9-hotpixel-repair/issues)**
 
 ## About
 
